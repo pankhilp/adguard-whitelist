@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Comprehensive Canadian Banking & Authenticator Whitelist
 ! Description: Canadian banks, government, postal/utilities, financial services, and authenticators
-! Updated: 2026-10-28
+! Updated: 2026-11-26
 ! Coverage: Web, Mobile Apps, APIs, CDNs, Regional Infrastructure
 
 ! ============================================
@@ -432,6 +432,14 @@
 @@||*.startpage.com^
 
 ! ============================================
+! === RAKUTEN CANADA CASHBACK & REFERRALS ===
+! ============================================
+! Rakuten Canada publicly documents its cashback portal and Button on rakuten.ca.
+! Additional affiliate-network domains are not confirmed in its public consumer docs.
+@@||rakuten.ca^
+@@||*.rakuten.ca^
+
+! ============================================
 ! === NOTES ===
 ! ============================================
 ! This whitelist assumes:
@@ -440,7 +448,7 @@
 ! 3. Regional Canadian endpoints included
 ! 4. Wildcard rules prevent future subdomain breakage
 ! 5. Payment processors included (Stripe, Adyen, Square)
-! 6. CDN infrastructure whitelisted to prevent edge caching issues
+! 6. CDN infrastructure included to prevent edge caching issues
 !
 ! STILL INCOMPLETE FOR:
 ! - Regional payment gateways (may need additions based on your usage)
