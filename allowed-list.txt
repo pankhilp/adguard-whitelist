@@ -434,10 +434,13 @@
 ! ============================================
 ! === RAKUTEN CANADA CASHBACK & REFERRALS ===
 ! ============================================
-! Rakuten Canada publicly documents its cashback portal and Button on rakuten.ca.
-! Additional affiliate-network domains are not confirmed in its public consumer docs.
+! Rakuten Canada public cashback portal and browser Button.
 @@||rakuten.ca^
 @@||*.rakuten.ca^
+
+! Rakuten Advertising / Linksynergy deep-link redirects
+@@||linksynergy.com^
+@@||*.linksynergy.com^
 
 ! ============================================
 ! === NOTES ===
