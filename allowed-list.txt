@@ -443,6 +443,12 @@
 @@||*.linksynergy.com^
 
 ! ============================================
+! === WEALTHSIMPLE (All domains and subdomains) ===
+! ============================================
+! Domain-anchored rule covers wealthsimple.com and all its subdomains.
+@@||wealthsimple.com^
+
+! ============================================
 ! === NOTES ===
 ! ============================================
 ! This whitelist assumes:
