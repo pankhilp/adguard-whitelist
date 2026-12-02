@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Title: Comprehensive Canadian Banking & Authenticator Whitelist
-! Description: Canadian banks, government, postal/utilities, financial services, and authenticators
-! Updated: 2026-11-26
+! Title: Comprehensive Canadian Banking, Authenticator & Retail Whitelist
+! Description: Canadian banks, government, postal/utilities, financial services, authenticators, and Costco retail
+! Updated: 2026-12-02
 ! Coverage: Web, Mobile Apps, APIs, CDNs, Regional Infrastructure
 
 ! ============================================
@@ -449,6 +449,33 @@
 @@||wealthsimple.com^
 
 ! ============================================
+! === COSTCO RETAIL (US & Canada) ===
+! ============================================
+! Domain-anchored rules cover Costco's base domains and all their subdomains.
+@@||costco.com^
+@@||costco.ca^
+
+! Costco product imagery/content delivery
+@@||costcoscene7.com^
+@@||s7d2.scene7.com^$domain=costco.com|costco.ca
+@@||scene7.com^$domain=costco.com|costco.ca
+
+! Ads and measurement allowed only when requested by Costco pages.
+! The $domain scoping prevents these third-party ad/analytics exceptions
+! from applying on unrelated sites.
+@@||doubleclick.net^$domain=costco.com|costco.ca
+@@||googleadservices.com^$domain=costco.com|costco.ca
+@@||googlesyndication.com^$domain=costco.com|costco.ca
+@@||google-analytics.com^$domain=costco.com|costco.ca
+@@||googletagmanager.com^$domain=costco.com|costco.ca
+@@||criteo.com^$domain=costco.com|costco.ca
+@@||adobedtm.com^$domain=costco.com|costco.ca
+@@||demdex.net^$domain=costco.com|costco.ca
+@@||everesttech.net^$domain=costco.com|costco.ca
+@@||linksynergy.com^$domain=costco.com|costco.ca
+@@||bazaarvoice.com^$domain=costco.com|costco.ca
+
+! ============================================
 ! === NOTES ===
 ! ============================================
 ! This whitelist assumes:
@@ -458,6 +485,7 @@
 ! 4. Wildcard rules prevent future subdomain breakage
 ! 5. Payment processors included (Stripe, Adyen, Square)
 ! 6. CDN infrastructure included to prevent edge caching issues
+! 7. Costco ad and analytics exceptions are scoped to costco.com/costco.ca
 !
 ! STILL INCOMPLETE FOR:
 ! - Regional payment gateways (may need additions based on your usage)
