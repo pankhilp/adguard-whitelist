@@ -475,6 +475,36 @@
 @@||linksynergy.com^$domain=costco.com|costco.ca
 @@||bazaarvoice.com^$domain=costco.com|costco.ca
 
+! Costco international storefront domains
+@@||costco.co.uk^
+@@||costco.com.au^
+@@||costco.com.mx^
+@@||costco.co.jp^
+@@||costco.com.tw^
+@@||costco.co.kr^
+@@||costco.es^
+@@||costco.fr^
+@@||costco.de^
+
+! Advertising, analytics, and measurement services allowed only on Costco pages.
+! Keep these exceptions scoped so they do not enable ads on other sites.
+@@||doubleclick.net^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||googleadservices.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||googlesyndication.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||google-analytics.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||googletagmanager.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||googletagservices.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||criteo.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||criteo.net^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||adobedtm.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||demdex.net^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||everesttech.net^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||linksynergy.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||bazaarvoice.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||facebook.net^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||adsrvr.org^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||taboola.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
+@@||outbrain.com^$domain=costco.com|costco.ca|costco.co.uk|costco.com.au|costco.com.mx|costco.co.jp|costco.com.tw|costco.co.kr|costco.es|costco.fr|costco.de
 ! ============================================
 ! === NOTES ===
 ! ============================================
